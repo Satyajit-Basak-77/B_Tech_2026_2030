@@ -1,0 +1,5 @@
+a = (1, 2, 3)
+a = set(a)
+b = (3, 1, 2)
+b = set(b)
+print(a==b)
