@@ -15,11 +15,11 @@ void main()
         printf("Enter the Content=\n");
         while (1)
         {
-            scanf("%c", &ch); // ch='hi trisha # how are you?'
+            scanf("%c", &ch); // ch='hi Satyajit # how are you?'
             if (ch == '#')
                 break;
             else
-                fputc(ch, fp); // hi trisha
+                fputc(ch, fp); // hi Satyajit
         }
     }
     fclose(fp);
