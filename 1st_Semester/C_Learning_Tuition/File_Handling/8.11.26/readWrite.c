@@ -27,6 +27,5 @@ void main()
         ch= fgetc(fp);
         printf("%c", ch);
         //sleep(1);
-        
     }
 }
